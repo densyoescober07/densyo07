@@ -1,0 +1,8 @@
+{
+  "name": "Chanelo's Place POS",
+  "description": "Full-featured POS with real-time analytics, inventory tracking, staff permissions, offline capabilities, multi-payment support, and GDPR compliance.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

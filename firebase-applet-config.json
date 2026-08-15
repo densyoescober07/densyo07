@@ -1,0 +1,6 @@
+{
+  "projectId": "demo-pos-app",
+  "appId": "demo-app-id",
+  "apiKey": "demo-key",
+  "authDomain": "demo.firebaseapp.com"
+}
